@@ -50,6 +50,10 @@ class MovieModel {
       video: json['video'] ?? false,
       softcore: json['softcore'] ?? false,
       genreIds: List<int>.from(json['genre_ids'] ?? []),
+
+
+
+
     );
 
 
